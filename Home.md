@@ -1,1 +1,7 @@
-Welcome to the ASE_lab4 wiki!
+# Team Members:
+
+1. Bhavya Sri Sirasanagandla
+     * Contribution : 50%
+2. Manideep Nadimpelli
+     * Contribution : 50%
+
